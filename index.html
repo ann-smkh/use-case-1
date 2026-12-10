@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ім’я Прізвище, дизайнер</title>
+  <meta name="description" content="Портфоліо дизайнера: застосунки, сайти й айдентика.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@800&family=Sofia+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<!-- data-project задає кольори всієї сторінки, див. styles.css -->
+<body data-project="transit">
+  <a class="skip" href="#work">До робіт</a>
+
+  <header class="top">
+    <!-- ЗАМІНИТИ: ім’я -->
+    <a class="name" href="#work">Ім’я Прізвище</a>
+    <nav aria-label="Головна навігація">
+      <a href="#about">Про мене</a>
+      <a href="#contact">Контакти</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="work" id="work">
+      <div class="intro">
+        <h1>Проєктую застосунки, сайти й айдентику, у яких легко розібратися з першого разу.</h1>
+
+        <!-- ЗАМІНИТИ: назви проєктів. Кожна кнопка відкриває панель з id із aria-controls -->
+        <div class="projects" role="tablist" aria-label="Проєкти" aria-orientation="vertical">
+          <button role="tab" id="tab-transit" aria-controls="transit" aria-selected="true">Маршрут</button>
+          <button role="tab" id="tab-bakery" aria-controls="bakery" aria-selected="false">Скоринка</button>
+          <button role="tab" id="tab-garden" aria-controls="garden" aria-selected="false">Ботсад</button>
+        </div>
+      </div>
+
+      <div class="panels">
+        <article class="panel" id="transit" role="tabpanel" aria-labelledby="tab-transit" tabindex="0">
+          <!-- Щоб поставити скриншот, замініть <svg> на <img src="..." alt="..."> -->
+          <svg class="art" viewBox="0 0 800 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Екран застосунку з маршрутом трамвая на тлі схеми ліній">
+            <rect width="800" height="640" fill="#f5c62c"/>
+            <g fill="none" stroke-width="26" stroke-linejoin="round">
+              <path d="M-20 150H190L330 290V660" stroke="#10284f"/>
+              <path d="M-20 500H150L420 230H820" stroke="#ffffff"/>
+              <path d="M640 -20V180L520 300V660" stroke="#e2532f"/>
+              <path d="M820 520H660L500 360" stroke="#10284f"/>
+            </g>
+            <g fill="#fff" stroke="#10284f" stroke-width="9">
+              <circle cx="110" cy="150" r="17"/><circle cx="150" cy="500" r="17"/><circle cx="640" cy="90" r="17"/><circle cx="720" cy="230" r="17"/><circle cx="720" cy="520" r="17"/>
+            </g>
+            <g transform="translate(272 52)">
+              <rect width="264" height="540" rx="40" fill="#10284f"/>
+              <rect x="11" y="11" width="242" height="518" rx="30" fill="#f4f8fd"/>
+              <text x="32" y="72" class="s" font-size="17">Додому</text>
+              <text x="30" y="142" class="d" font-size="74">12 хв</text>
+              <path d="M44 190V402" stroke="#e2532f" stroke-width="10"/>
+              <g fill="#f4f8fd" stroke="#10284f" stroke-width="5"><circle cx="44" cy="190" r="10"/><circle cx="44" cy="296" r="10"/><circle cx="44" cy="402" r="10"/></g>
+              <g class="s" font-size="18"><text x="72" y="196">Площа Ринок</text><text x="72" y="302">Оперний театр</text><text x="72" y="408">Парк</text></g>
+              <rect x="72" y="222" width="104" height="38" rx="19" fill="#e2532f"/>
+              <text x="124" y="247" class="s" font-size="17" style="fill:#fff" text-anchor="middle">Трамвай 4</text>
+              <rect x="28" y="450" width="208" height="56" rx="16" fill="#10284f"/>
+              <text x="132" y="484" class="s" font-size="18" style="fill:#fff" text-anchor="middle">Поїхали</text>
+            </g>
+          </svg>
+          <div class="about-project">
+            <h2>Застосунок для міського транспорту</h2>
+            <p>Показує один найкращий маршрут замість списку з десяти. Пасажир одразу бачить, коли буде вдома.</p>
+            <p class="role">Дослідження, інтерфейс, прототип. 2026</p>
+          </div>
+        </article>
+
+        <article class="panel" id="bakery" role="tabpanel" aria-labelledby="tab-bakery" tabindex="0">
+          <svg class="art" viewBox="0 0 800 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Паперовий пакет і кругла наліпка пекарні на червоному тлі">
+            <rect width="800" height="640" fill="#dc4429"/>
+            <g transform="rotate(-5 330 340)">
+              <path d="M150 96l24 20 24-20 24 20 24-20 24 20 24-20 24 20 24-20 24 20 24-20 24 20 24-20 24 20 24-20V590H150Z" fill="#fff4f2"/>
+              <path d="M150 150H486" stroke="#f3c3d0" stroke-width="5"/>
+              <text x="318" y="258" class="b" font-size="94" text-anchor="middle">Скоринка</text>
+              <g fill="#dc4429">
+                <path d="M196 356c0-44 54-62 122-62s122 18 122 62c0 24-18 34-40 34H236c-22 0-40-10-40-34Z"/>
+                <path d="M196 476c0-44 54-62 122-62s122 18 122 62c0 24-18 34-40 34H236c-22 0-40-10-40-34Z" fill="#4a1026"/>
+              </g>
+              <g stroke="#fff4f2" stroke-width="11" stroke-linecap="round"><path d="M254 322l20 38M308 316l20 38M362 320l20 38M254 442l20 38M308 436l20 38M362 440l20 38"/></g>
+              <text x="318" y="556" class="b" font-size="27" text-anchor="middle">Печемо щодня з шостої ранку</text>
+            </g>
+            <g transform="translate(618 424) rotate(10)">
+              <circle r="122" fill="#f3c3d0"/>
+              <circle r="106" fill="none" stroke="#4a1026" stroke-width="4"/>
+              <text y="-12" class="b" font-size="66" text-anchor="middle">Ще</text>
+              <text y="48" class="b" font-size="66" text-anchor="middle">тепле</text>
+            </g>
+          </svg>
+          <div class="about-project">
+            <h2>Айдентика для пекарні</h2>
+            <p>Логотип, пакування й наліпки. Усе друкується двома фарбами, тож маленькій пекарні це по кишені.</p>
+            <p class="role">Айдентика, пакування. 2025</p>
+          </div>
+        </article>
+
+        <article class="panel" id="garden" role="tabpanel" aria-labelledby="tab-garden" tabindex="0">
+          <svg class="art" viewBox="0 0 800 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Сторінка сайту ботанічного саду з календарем цвітіння">
+            <rect width="800" height="640" fill="#1d5a35"/>
+            <g fill="#2f7a48">
+              <path d="M-40 660C-30 440 60 300 230 220 250 420 150 590-40 660Z"/>
+              <path d="M840 -30C820 170 720 290 560 350 560 170 660 30 840-30Z"/>
+            </g>
+            <g transform="translate(110 92)">
+              <rect width="580" height="456" rx="14" fill="#f7fbf3"/>
+              <text x="32" y="46" class="g" font-size="17">Ботанічний сад</text>
+              <text x="548" y="46" class="g" font-size="17" text-anchor="end">Купити квиток</text>
+              <text x="30" y="122" class="gd" font-size="76">Що цвіте зараз</text>
+              <g class="g" font-size="16">
+                <text x="32" y="196">Магнолії</text><text x="32" y="252">Бузок</text><text x="32" y="308">Півонії</text><text x="32" y="364">Троянди</text>
+                <text x="140" y="424">Квітень</text><text x="276" y="424">Травень</text><text x="412" y="424">Червень</text>
+              </g>
+              <path d="M140 160V396M276 160V396M412 160V396M548 160V396" stroke="#c3dcb4" stroke-width="2"/>
+              <rect x="152" y="174" width="112" height="34" rx="17" fill="#e79ac0"/>
+              <rect x="236" y="230" width="128" height="34" rx="17" fill="#a98bd6"/>
+              <rect x="318" y="286" width="130" height="34" rx="17" fill="#e5567f"/>
+              <rect x="396" y="342" width="152" height="34" rx="17" fill="#ee8a3a"/>
+              <path d="M334 162V396" stroke="#16361e" stroke-width="4"/><circle cx="334" cy="162" r="8" fill="#16361e"/>
+            </g>
+          </svg>
+          <div class="about-project">
+            <h2>Сайт ботанічного саду</h2>
+            <p>Календар цвітіння на головній відповідає на перше запитання відвідувача: чи варто їхати цими вихідними.</p>
+            <p class="role">Структура, вебдизайн. 2024</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="rest">
+      <section class="about" id="about">
+        <h2>Про мене</h2>
+        <!-- ЗАМІНИТИ: текст і досвід -->
+        <div class="bio">
+          <p>Починаю з розмов із людьми, які користуватимуться продуктом, і лише потім відкриваю Figma. Показую чернетки рано, щоб помилки коштували дешево.</p>
+          <p>Працюю з командами розробки: передаю не лише макети, а й стани, тексти та логіку.</p>
+        </div>
+        <dl class="jobs">
+          <div><dt>2023 – зараз</dt><dd>Незалежний дизайнер</dd></div>
+          <div><dt>2020 – 2023</dt><dd>Продуктовий дизайнер, назва компанії</dd></div>
+          <div><dt>2018 – 2020</dt><dd>Графічний дизайнер, назва студії</dd></div>
+        </dl>
+      </section>
+
+      <footer class="contact" id="contact">
+        <h2>Маєте проєкт? Напишіть мені.</h2>
+        <!-- ЗАМІНИТИ: пошта й посилання на профілі -->
+        <a class="mail" href="mailto:hello@example.com">hello@example.com</a>
+        <p class="links">
+          <a href="https://www.behance.net/">Behance</a>
+          <a href="https://www.linkedin.com/">LinkedIn</a>
+          <a href="https://www.instagram.com/">Instagram</a>
+        </p>
+      </footer>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
